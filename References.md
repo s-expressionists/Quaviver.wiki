@@ -3,3 +3,4 @@
 - [Printing floating-point numbers quickly and accurately](https://dl.acm.org/doi/10.1145/231379.231397); Burger, Dybvig
 - [Ryū: fast float-to-string conversion](https://dl.acm.org/doi/10.1145/3296979.3192369); Adams
 - [The Schubfach way to render doubles](https://drive.google.com/file/d/1IEeATSVnEE6TkrHlCYNY2GjaraBjOT4f/edit); Giulietti
+- https://github.com/s-expressionists/Eclector/issues/68
