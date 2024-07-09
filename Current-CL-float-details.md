@@ -15,3 +15,20 @@
 * ECL's long-float is whatever is provided by C's long double. On x86 platforms 
   this is the 80-bit float provided by the Intel processors. On platforms like 
   ARM it could be __float128.
+
+# sbcl-2.4.5-linux-x64 float traits
+| trait            | single-float | double-float |
+|------------------|-------------:|-------------:|
+| storage-size     |           32 |           64 |
+| significand-size |           24 |           53 |
+| exponent-size    |            8 |           11 |
+| sign-size        |            1 |            1 |
+| hidden-bit-p     | T            | T            |
+| subnormalp       | T            | T            |
+| non-number-p     | T            | T            |
+| exponent-bias    |          150 |         1075 |
+| max-exponent     |          104 |          971 |
+| min-exponent     |         -172 |        -1126 |
+| arithmetic-size  |           32 |           64 |
+
+
