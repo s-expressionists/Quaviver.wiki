@@ -31,4 +31,20 @@
 | min-exponent     |         -172 |        -1126 |
 | arithmetic-size  |           32 |           64 |
 
+ecl-23.9.9-unknown-linux-aarch64 float traits
++------------------+--------------+--------------+------------+
+| trait            | single-float | double-float | long-float |
++------------------+--------------+--------------+------------+
+| storage-size     |           32 |           64 |        128 |
+| significand-size |           24 |           53 |        113 |
+| exponent-size    |            8 |           11 |         15 |
+| sign-size        |            1 |            1 |          1 |
+| hidden-bit-p     | T            | T            | T          |
+| subnormalp       | T            | T            | T          |
+| non-number-p     | T            | T            | T          |
+| exponent-bias    |          150 |         1075 |      16495 |
+| max-exponent     |          104 |          971 |      16271 |
+| min-exponent     |         -172 |        -1126 |     -16606 |
+| arithmetic-size  |           32 |           64 |        128 |
++------------------+--------------+--------------+------------+
 
