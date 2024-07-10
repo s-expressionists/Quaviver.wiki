@@ -10,3 +10,5 @@
 - [How to read floating point numbers accurately](https://dl.acm.org/doi/10.1145/93542.93557); Clinger
 - [How to read floating point numbers accurately \[Retrospective\]](http://52.43.43.180/Professional/Research/Papers/retrospective.pdf); Clinger
 - [Easy Accurate Reading and Writing of Floating-Point Numbers](https://arxiv.org/abs/1310.8121); Jaffer
+- [Number Parsing at a Gigabyte per Second](https://arxiv.org/abs/2101.11408); Lemire
+- [Fast Number Parsing Without Fallback](https://arxiv.org/abs/2212.06644); Mushtak, Lemire
