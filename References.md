@@ -1,8 +1,11 @@
+- [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
 - [How to Print Floating-Point Numbers Accurately](https://dl.acm.org/doi/10.1145/989393.989431); Steele, White
 - [How to Print Floating-Point Numbers Accurately \[Retrospective\]](https://kurtstephens.com/files/p372-steele.pdf); Steele, White
 - [Printing floating-point numbers quickly and accurately](https://dl.acm.org/doi/10.1145/231379.231397); Burger, Dybvig
+- [Printing Floating-Point Numbers Quickly and Accurately with Integers](https://www.cs.tufts.edu/~nr/cs257/archive/florian-loitsch/printf.pdf); Loitsch
 - [Ryū: fast float-to-string conversion](https://dl.acm.org/doi/10.1145/3296979.3192369); Adams
 - [The Schubfach way to render doubles](https://drive.google.com/file/d/1IEeATSVnEE6TkrHlCYNY2GjaraBjOT4f/edit); Giulietti
+- [Dragonbox: A New Floating-Point Binary-to-Decimal Conversion Algorithm](https://github.com/jk-jeon/dragonbox/blob/master/other_files/Dragonbox.pdf); Jeon
 - https://github.com/s-expressionists/Eclector/issues/68
 - [How to read floating point numbers accurately](https://dl.acm.org/doi/10.1145/93542.93557); Clinger
 - [How to read floating point numbers accurately \[Retrospective\]](http://52.43.43.180/Professional/Research/Papers/retrospective.pdf); Clinger
