@@ -5,7 +5,7 @@
 | CCL            | binary32    | binary32     | binary64     | binary64     |
 | CLISP          | custom25    | binary32     | binary64     | arbitrary    |
 | CMUCL          | binary32    | binary32     | binary64     | binary64     |
-| Clasp          | binary32    | binary32     | binary64     | binary64     |
+| Clasp          | binary32    | binary32     | binary64     | binary64, binary80 or binary128  |
 | ECL            | binary32    | binary32     | binary64     | long double* |
 | GCL            | binary32    | binary64     | binary64     | binary64     |
 | Lispworks      | binary32    | binary32     | binary64     | binary64     |
